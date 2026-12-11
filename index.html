@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b09">
+<title>ITGEEK — Python від нуля до розробника</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--bg:#080b09;--panel:#101612;--panel2:#141d17;--green:#a6ff4d;--green2:#62d62e;--muted:#9ba99e;--white:#f2f7f1;--line:rgba(166,255,77,.16);--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Manrope,Arial,sans-serif;line-height:1.6;overflow-x:hidden}a{color:inherit;text-decoration:none}button,input,select{font:inherit}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}.mono{font-family:'DM Mono',monospace;color:var(--green);font-size:.78rem;letter-spacing:.13em;text-transform:uppercase}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.07)}.brand{font-weight:800;font-size:1.45rem;letter-spacing:-.07em}.brand span{color:var(--green)}.navlinks{display:flex;gap:29px;color:#c0cbc2;font-size:.88rem}.navlinks a:hover{color:var(--green)}.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 20px;border-radius:8px;background:var(--green);color:#091006;font-weight:800;border:1px solid var(--green);transition:.2s;cursor:pointer}.navcta:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 10px 35px #8dfc3c28}.btn.ghost{background:transparent;color:var(--white);border-color:#506052}.btn.ghost:hover{border-color:var(--green);color:var(--green)}.hero{position:relative;padding:94px 0 90px;min-height:640px;display:flex;align-items:center}.hero:before{content:"";position:absolute;width:570px;height:570px;border-radius:50%;right:-100px;top:15px;background:radial-gradient(circle,#78ef3825,transparent 68%);pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center}.eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:22px}.dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 18px var(--green)}h1{font-size:clamp(3.1rem,6.6vw,5.9rem);line-height:.99;letter-spacing:-.075em;margin:0 0 25px;font-weight:800}h1 em{font-style:normal;color:var(--green)}.lead{font-size:1.08rem;color:#b4c0b6;max-width:570px;margin-bottom:30px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.proof{display:flex;gap:28px;margin-top:45px;color:#aab7ac;font-size:.82rem}.proof strong{display:block;color:white;font-size:1.2rem}.code-card{position:relative;background:linear-gradient(145deg,#17221a,#0d130f);border:1px solid #344d35;border-radius:17px;padding:20px;box-shadow:0 25px 90px #0009;transform:rotate(1.5deg)}.code-top{display:flex;justify-content:space-between;color:#809184;font: .75rem 'DM Mono';border-bottom:1px solid #29382c;padding-bottom:15px;margin-bottom:20px}.lights{display:flex;gap:6px}.lights i{width:8px;height:8px;border-radius:50%;background:#405143}.code{font: .88rem/2 'DM Mono',monospace;color:#c9d6cb;white-space:pre-wrap}.kw{color:#c792ea}.fn{color:#a6ff4d}.str{color:#e5c07b}.num{color:#78c6ff}.terminal{margin-top:20px;background:#080d09;border:1px solid #26352a;border-radius:9px;padding:13px 15px;color:#9daea0;font: .78rem 'DM Mono'}.terminal b{color:var(--green)}.float-tag{position:absolute;right:-20px;bottom:40px;background:#1a271b;border:1px solid #44633c;border-radius:10px;padding:12px 16px;font-size:.8rem;box-shadow:0 10px 30px #0008}.float-tag strong{color:var(--green);font-size:1.1rem;display:block}.section{padding:90px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:42px}.section h2{font-size:clamp(2rem,4vw,3.35rem);letter-spacing:-.06em;line-height:1.08;margin:12px 0 0}.section-head p{max-width:430px;color:var(--muted);margin:0}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.stat{padding:24px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(145deg,#121a14,#0c110e)}.stat strong{font-size:2rem;letter-spacing:-.06em;display:block;color:var(--green)}.stat span{font-size:.84rem;color:var(--muted)}.dark-band{background:#0d130f;border-block:1px solid rgba(255,255,255,.05)}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.feature{padding:25px;border:1px solid #26372a;border-radius:12px;background:#101712}.feature .icon{width:42px;height:42px;border-radius:10px;background:#1c2d1b;color:var(--green);display:grid;place-items:center;font-size:1.2rem;margin-bottom:22px}.feature h3{margin:0 0 8px;font-size:1.08rem}.feature p{color:var(--muted);font-size:.9rem;margin:0}.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.phase{position:relative;padding:25px;border-radius:13px;border:1px solid #2a3b2d;background:linear-gradient(160deg,#131d16,#0d120f);min-height:270px}.phase .period{color:var(--green);font: .76rem 'DM Mono';letter-spacing:.1em}.phase h3{font-size:1.35rem;margin:12px 0}.phase p{color:var(--muted);font-size:.9rem}.phase ul{padding-left:18px;color:#c9d3ca;font-size:.87rem}.phase li{margin:7px 0}.phase .number{position:absolute;right:20px;top:16px;font:2.2rem 'DM Mono';color:#25352a}.career{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:center}.career-box{padding:30px;background:linear-gradient(145deg,#19251a,#0d130f);border:1px solid #3d5a36;border-radius:15px}.career-step{display:flex;gap:15px;padding:17px 0;border-bottom:1px solid #2b392d}.career-step:last-child{border:0}.check{flex:0 0 28px;height:28px;border-radius:50%;background:#253a20;color:var(--green);display:grid;place-items:center}.career-step b{display:block}.career-step span{font-size:.85rem;color:var(--muted)}.salary-intro{max-width:660px;color:var(--muted)}.salary-tools{display:flex;gap:12px;flex-wrap:wrap;margin:25px 0}.select{background:#111a14;color:white;border:1px solid #344638;border-radius:8px;padding:12px 15px;min-width:220px}.salary-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.salary{padding:22px;border:1px solid #2a3a2c;background:#101712;border-radius:12px}.salary small{color:var(--muted)}.salary h3{margin:5px 0 12px}.salary strong{font-size:1.8rem;color:var(--green);letter-spacing:-.05em}.salary p{font-size:.78rem;color:#89988c;margin:5px 0 0}.salary-note{color:#839086;font-size:.77rem;margin-top:17px}.faq{max-width:850px;margin:auto}.faq details{border-bottom:1px solid #2a382c;padding:20px 0}.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between}.faq summary:after{content:"+";color:var(--green);font-size:1.3rem}.faq details[open] summary:after{content:"−"}.faq p{color:var(--muted);max-width:740px}.cta{padding:65px;border-radius:18px;background:radial-gradient(circle at 90% 20%,#8cff3c24,transparent 35%),linear-gradient(120deg,#17251a,#101712);border:1px solid #3c5736;display:flex;justify-content:space-between;align-items:center;gap:30px}.cta h2{font-size:clamp(2rem,4vw,3.4rem);line-height:1.05;letter-spacing:-.06em;margin:12px 0}.cta p{color:var(--muted);max-width:520px}.footer{padding:35px 0;border-top:1px solid #202b22;color:#829086;font-size:.8rem}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.modal{position:fixed;inset:0;background:#000b;display:none;place-items:center;padding:20px;z-index:10}.modal.open{display:grid}.modal-card{width:min(480px,100%);background:#111a14;border:1px solid #45633c;border-radius:15px;padding:28px;position:relative}.modal-card h2{margin:5px 0 8px}.modal-card p{color:var(--muted);font-size:.9rem}.modal-card input{width:100%;margin:7px 0 13px;padding:13px;background:#080d09;border:1px solid #344638;border-radius:7px;color:white}.modal-card label{font-size:.82rem;color:#c0cbc2}.close{position:absolute;right:17px;top:12px;background:none;border:0;color:white;font-size:1.5rem;cursor:pointer}.form-note{font-size:.75rem!important}.mobile-menu{display:none}
+@media(max-width:850px){.navlinks{display:none}.mobile-menu{display:block;background:none;color:white;border:0;font-size:1.5rem}.hero{padding:65px 0}.hero-grid,.career{grid-template-columns:1fr}.code-card{max-width:560px}.stats{grid-template-columns:repeat(2,1fr)}.features,.timeline,.salary-grid{grid-template-columns:repeat(2,1fr)}.section-head{display:block}.section-head p{margin-top:15px}.cta{padding:35px;display:block}.cta .btn{margin-top:10px}}
+@media(max-width:560px){.wrap{width:min(100% - 30px,var(--max))}.nav{height:70px}.navcta{display:none}.hero{min-height:0}.hero-grid{gap:45px}h1{font-size:3.3rem}.proof{gap:17px}.stats,.features,.timeline,.salary-grid{grid-template-columns:1fr}.section{padding:65px 0}.float-tag{right:-5px}.code{font-size:.74rem}.cta{padding:27px}.section h2{font-size:2.35rem}}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="#">IT<span>GEEK</span><span style="color:#e9f2e9">.</span></a>
+  <nav class="navlinks"><a href="#program">Програма</a><a href="#career">Кар'єра</a><a href="#salary">Зарплати</a><a href="#faq">FAQ</a></nav>
+  <a class="navcta" href="#start">Записатися <span>↗</span></a>
+  <button class="mobile-menu" aria-label="Меню" onclick="document.querySelector('#program').scrollIntoView()">☰</button>
+</header>
+<main>
+<section class="wrap hero">
+ <div class="hero-grid">
+  <div>
+   <div class="eyebrow"><span class="dot"></span><span class="mono">Твій старт в IT починається тут</span></div>
+   <h1>Від нуля<br>до <em>Python</em><br>розробника.</h1>
+   <p class="lead">18 місяців практики, реальні проєкти та кар'єрна підтримка. Побудуй навички, з якими зможеш претендувати на першу роботу в IT.</p>
+   <div class="hero-actions"><a class="btn" href="#program">Дивитися програму <span>↘</span></a><button class="btn ghost" onclick="openModal()">Отримати консультацію</button></div>
+   <div class="proof"><div><strong>18 міс.</strong>повна програма</div><div><strong>12+</strong>проєктів у портфоліо</div><div><strong>1:1</strong>кар'єрний супровід</div></div>
+  </div>
+  <div class="code-card">
+   <div class="code-top"><span class="lights"><i></i><i></i><i></i></span><span>your_future.py</span><span>● LIVE</span></div>
+   <div class="code"><span class="kw">class</span> <span class="fn">FutureDeveloper</span>:
+    <br>  <span class="kw">def</span> <span class="fn">__init__</span>(self):
+    <br>    self.skills = [<span class="str">"Python"</span>,
+    <br>                   <span class="str">"Django"</span>,
+    <br>                   <span class="str">"SQL"</span>,
+    <br>                   <span class="str">"Git"</span>]
+    <br>    self.mindset = <span class="str">"keep_building"</span>
+    <br><br>  <span class="kw">def</span> <span class="fn">launch_career</span>(self):
+    <br>    <span class="kw">return</span> <span class="str">"Hello, IT world!"</span>
+   </div>
+   <div class="terminal"><span> $ python your_future.py</span><br><b>✓</b> Skills loaded. Career mode: ON_</div>
+   <div class="float-tag"><strong>18 місяців</strong>до впевненого старту</div>
+  </div>
+ </div>
+</section>
+<section class="dark-band">
+ <div class="wrap section" style="padding-top:48px;padding-bottom:48px">
+  <div class="stats">
+   <div class="stat"><strong>18</strong><span>місяців системного навчання</span></div>
+   <div class="stat"><strong>12+</strong><span>практичних робіт і проєктів</span></div>
+   <div class="stat"><strong>4</strong><span>ключові етапи розвитку</span></div>
+   <div class="stat"><strong>1:1</strong><span>підтримка кар'єрного ментора</span></div>
+  </div>
+ </div>
+</section>
+<section class="wrap section">
+ <div class="section-head"><div><div class="mono">Чому ITGEEK</div><h2>Не просто дивишся уроки.<br><span style="color:var(--green)">Створюєш майбутнє.</span></h2></div><p>Навчання побудоване навколо практики: від першого рядка коду до застосунку, який не соромно показати роботодавцю.</p></div>
+ <div class="features">
+  <article class="feature"><div class="icon">⌘</div><h3>Навчання з нуля</h3><p>Пояснюємо складне просто. Не потрібен попередній досвід програмування — лише цікавість і регулярна практика.</p></article>
+  <article class="feature"><div class="icon">⚡</div><h3>Практика з першого дня</h3><p>Домашні завдання, код-рев'ю та проєкти, що поступово ускладнюються разом із твоїми навичками.</p></article>
+  <article class="feature"><div class="icon">↗</div><h3>Фокус на працевлаштуванні</h3><p>Портфоліо, GitHub, резюме, LinkedIn, підготовка до технічних і HR-співбесід.</p></article>
+ </div>
+</section>
+<section class="dark-band" id="program">
+ <div class="wrap section">
+  <div class="section-head"><div><div class="mono">Навчальний маршрут / 01—18</div><h2>Твій шлях у Python<br>за <span style="color:var(--green)">1,5 роки.</span></h2></div><p>Послідовна програма з чотирьох етапів. На кожному — нові інструменти, практика та результат, який можна додати до портфоліо.</p></div>
+  <div class="timeline">
+   <article class="phase"><span class="number">01</span><div class="period">МІСЯЦІ 1–3</div><h3>Фундамент Python</h3><p>Навчишся мислити як програміст і впевнено працювати з кодом.</p><ul><li>Основи Python, типи даних, умови, цикли</li><li>Функції, модулі, робота з файлами</li><li>ООП, винятки, алгоритмічне мислення</li><li>Git та GitHub</li></ul></article>
+   <article class="phase"><span class="number">02</span><div class="period">МІСЯЦІ 4–6</div><h3>Розробка та дані</h3><p>Перейдеш від окремих скриптів до структурованих програм.</p><ul><li>Алгоритми та структури даних</li><li>SQL, PostgreSQL, проєктування БД</li><li>HTTP, API, JSON</li><li>Тестування та налагодження</li></ul></article>
+   <article class="phase"><span class="number">03</span><div class="period">МІСЯЦІ 7–12</div><h3>Backend Developer</h3><p>Створиш серверну частину сучасних вебзастосунків.</p><ul><li> Django / FastAPI та REST API</li><li>Авторизація, безпека, ORM</li><li>Docker, Linux, деплой</li><li>Командна розробка та code review</li></ul></article>
+   <article class="phase"><span class="number">04</span><div class="period">МІСЯЦІ 13–15</div><h3>Портфоліо та якість</h3><p>Закріпиш знання на комплексних задачах.</p><ul><li>Фінальний командний проєкт</li><li>Архітектура та оптимізація</li><li>CI/CD, логування, моніторинг</li><li>Документація та презентація проєкту</li></ul></article>
+   <article class="phase"><span class="number">05</span><div class="period">МІСЯЦІ 16–17</div><h3>Підготовка до роботи</h3><p>Перетвориш навчальний досвід на професійну історію.</p><ul><li>Резюме та LinkedIn</li><li>GitHub-портфоліо та pet-проєкти</li><li>Алгоритмічні задачі й mock interview</li><li>Тестові завдання та фідбек</li></ul></article>
+   <article class="phase"><span class="number">06</span><div class="period">МІСЯЦЬ 18</div><h3>Кар'єрний старт</h3><p>Підтримаємо під час виходу на ринок праці.</p><ul><li>Стратегія пошуку вакансій</li><li>Підготовка до співбесід</li><li>Розбір оферів і переговори</li><li>План розвитку після курсу</li></ul></article>
+  </div>
+ </div>
+</section>
+<section class="wrap section" id="career">
+ <div class="career">
+  <div><div class="mono">Career support / не залишаємо наодинці</div><h2>Навчання закінчується. <span style="color:var(--green)">Підтримка — ні.</span></h2><p class="salary-intro">Кар'єрна підтримка інтегрована в програму, щоб ти не просто знав Python, а розумів, як презентувати себе роботодавцю та проходити відбір.</p><a class="btn" href="#start" style="margin-top:20px">Обговорити навчання ↗</a></div>
+  <div class="career-box">
+   <div class="career-step"><div class="check">✓</div><div><b>Персональний кар'єрний план</b><span>Визначення цільових ролей і план виходу на ринок.</span></div></div>
+   <div class="career-step"><div class="check">✓</div><div><b>Резюме та LinkedIn</b><span>Допомога з оформленням профілю й портфоліо.</span></div></div>
+   <div class="career-step"><div class="check">✓</div><div><b>Тренувальні співбесіди</b><span>Технічні питання, live coding та HR-інтерв'ю.</span></div></div>
+   <div class="career-step"><div class="check">✓</div><div><b>Пошук вакансій та фідбек</b><span>Стратегія відгуків, аналіз тестових і підготовка до оферу.</span></div></div>
+  </div>
+ </div>
+</section>
+<section class="dark-band" id="salary">
+ <div class="wrap section">
+  <div class="mono">IT market / орієнтири зарплат</div><h2>Скільки заробляють<br><span style="color:var(--green)">IT-фахівці?</span></h2>
+  <p class="salary-intro">Обери професію та рівень, щоб переглянути орієнтовний діапазон місячної зарплати. Значення наведені в USD для ринку України й залежать від досвіду, англійської, компанії та формату роботи.</p>
+  <div class="salary-tools"><select class="select" id="role" aria-label="Професія"><option value="python">Python Developer</option><option value="frontend">Frontend Developer</option><option value="qa">QA Engineer</option><option value="data">Data Analyst</option><option value="devops">DevOps Engineer</option><option value="design">UI/UX Designer</option></select><select class="select" id="level" aria-label="Рівень"><option value="junior">Junior</option><option value="middle" selected>Middle</option><option value="senior">Senior</option></select></div>
+  <div class="salary-grid" id="salaryCards" aria-live="polite"></div>
+  <p class="salary-note">* Це довідкові ринкові орієнтири, а не гарантований дохід чи офіційна статистична медіана. Зарплати змінюються; суми можуть бути до оподаткування. Перед ухваленням кар'єрних рішень перевіряй актуальні зарплатні звіти та вакансії.</p>
+ </div>
+</section>
+<section class="wrap section">
+ <div class="section-head"><div><div class="mono">Для кого цей курс</div><h2>Твоя точка старту<br>не має значення.</h2></div><p>Важливіше, куди ти готовий рухатися. Програма допоможе побудувати міцну базу й перейти до професійної розробки.</p></div>
+ <div class="features">
+  <article class="feature"><div class="icon">01</div><h3>Повний новачок</h3><p>Починаєш без досвіду та хочеш отримати структурований маршрут у програмуванні.</p></article>
+  <article class="feature"><div class="icon">02</div><h3>Змінюєш професію</h3><p>Хочеш перейти в IT, опанувати затребуваний стек і створити нову кар'єрну траєкторію.</p></article>
+  <article class="feature"><div class="icon">03</div><h3>Вже пробував кодити</h3><p>Маєш базові знання, але хочеш систематизувати їх і навчитися створювати реальні продукти.</p></article>
+ </div>
+</section>
+<section class="dark-band" id="faq"><div class="wrap section"><div class="mono" style="text-align:center">FAQ / запитання</div><h2 style="text-align:center;margin-bottom:38px">Коротко про головне.</h2>
+ <div class="faq">
+  <details><summary>Чи потрібен досвід програмування?</summary><p>Ні. Програма починається з основ і поступово переходить до backend-розробки. Регулярна практика та виконання завдань — обов'язкові.</p></details>
+  <details><summary>Скільки триває навчання?</summary><p>Повний маршрут розрахований на 18 місяців. Тривалість і темп проходження окремих модулів можуть залежати від формату навчання.</p></details>
+  <details><summary>Чи гарантоване працевлаштування?</summary><p>Ні, працевлаштування не можна гарантувати. ITGEEK передбачає кар'єрну підтримку, підготовку до відбору та допомогу з презентацією навичок.</p></details>
+  <details><summary>Яку професію можна опанувати?</summary><p>Основний трек — Python Backend Developer. Під час навчання також отримаєш базове розуміння вебтехнологій, баз даних, тестування та командної розробки.</p></details>
+  <details><summary>Чи можна поєднувати курс із роботою?</summary><p>Так, якщо виділяти стабільний час на заняття та самостійну практику. Рекомендоване навантаження варто уточнити під час консультації.</p></details>
+ </div>
+</div></section>
+<section class="wrap section" id="start">
+ <div class="cta"><div><div class="mono">Your next commit starts here</div><h2>Готовий написати<br>перший рядок?</h2><p>Залиш заявку — обговоримо твою ціль, формат навчання та наступні кроки до кар'єри в IT.</p></div><button class="btn" onclick="openModal()">Хочу на курс <span>↗</span></button></div>
+</section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#">IT<span>GEEK</span><span style="color:#e9f2e9">.</span></a><span>© 2026 ITGEEK. Навчайся. Створюй. Розвивайся.</span><span>Python • Backend • Career</span></div></footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+ <div class="modal-card"><button class="close" aria-label="Закрити" onclick="closeModal()">×</button><div class="mono">ITGEEK / консультація</div><h2 id="modalTitle">Почнемо знайомство?</h2><p>Заповни коротку форму — ми зв'яжемося з тобою, щоб розповісти про програму.</p>
+ <form id="leadForm"><label>Як до тебе звертатися</label><input required name="name" placeholder="Твоє ім'я"><label>Телефон або email</label><input required name="contact" placeholder="+380... або name@email.com"><label>Що тебе цікавить?</label><select class="select" style="width:100%;margin:7px 0 15px" name="goal"><option>Python з нуля</option><option>Зміна професії</option><option>Деталі програми та ціна</option></select><button class="btn" style="width:100%" type="submit">Надіслати заявку ↗</button><p class="form-note" id="formMessage" aria-live="polite"></p></form>
+ </div>
+</div>
+<script>
+const salaryData={
+ python:{name:'Python Developer',junior:[700,1300],middle:[2200,3800],senior:[4000,6000]},
+ frontend:{name:'Frontend Developer',junior:[600,1200],middle:[2000,3500],senior:[3800,5500]},
+ qa:{name:'QA Engineer',junior:[500,1000],middle:[1500,2800],senior:[3000,4500]},
+ data:{name:'Data Analyst',junior:[700,1300],middle:[1800,3200],senior:[3500,5000]},
+ devops:{name:'DevOps Engineer',junior:[900,1600],middle:[2500,4500],senior:[4500,6500]},
+ design:{name:'UI/UX Designer',junior:[600,1100],middle:[1600,3000],senior:[3200,4800]}
+};
+const levelNames={junior:'Junior',middle:'Middle',senior:'Senior'};
+function renderSalary(){
+ const role=document.getElementById('role').value, level=document.getElementById('level').value;
+ const [min,max]=salaryData[role][level];
+ const cards=[
+  {label:'Орієнтир для рівня',value:`$${min.toLocaleString('en-US')} – $${max.toLocaleString('en-US')}`,note:`${salaryData[role].name} · ${levelNames[level]}`},
+  {label:'Річний еквівалент',value:`$${(min*12/1000).toFixed(1)}k – $${(max*12/1000).toFixed(1)}k`,note:'Розрахунок × 12 місяців'},
+  {label:'Що впливає на дохід',value:'Skills + Impact',note:'Досвід, англійська, домен і відповідальність'}
+ ];
+ document.getElementById('salaryCards').innerHTML=cards.map(c=>`<article class="salary"><small>${c.label}</small><h3>${c.note}</h3><strong>${c.value}</strong><p>${c===cards[2]?'Не лише назва посади визначає компенсацію.':'Орієнтовний діапазон, USD / місяць'}</p></article>`).join('');
+}
+document.getElementById('role').addEventListener('change',renderSalary);
+document.getElementById('level').addEventListener('change',renderSalary);
+renderSalary();
+function openModal(){document.getElementById('modal').classList.add('open');document.body.style.overflow='hidden'}
+function closeModal(){document.getElementById('modal').classList.remove('open');document.body.style.overflow=''}
+document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+document.getElementById('leadForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const data=Object.fromEntries(new FormData(e.target).entries());
+ document.getElementById('formMessage').textContent='Надіслано! Дякуємо за заявку.';
+ e.target.querySelector('button').textContent='Надіслано ✓';
+});
+</script>
+</body>
+</html>
